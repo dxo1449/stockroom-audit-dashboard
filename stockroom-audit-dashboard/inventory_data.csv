@@ -1,0 +1,151 @@
+Asset Tag,Device,Category,Department,Assigned To,Status,Assigned Date,Location,Condition,Cost
+PHN0002,iPhone 13,Phone,Engineering,,Available,,MSP Stockroom,New,360.12
+DCK0002,Dell WD19,Docking Station,Sales,Jane Klein,Assigned,2025-03-08,MSP Stockroom,Good,204.4
+LAP0002,Dell Latitude 7450,Laptop,Operations,Marcus Foster,Assigned,2026-06-14,Remote - Employee Home,Fair,477.3
+MON0002,"LG 24"" Monitor",Monitor,IT,Jane Doe,Assigned,2024-05-10,Remote - Employee Home,New,1887.36
+PHN0003,iPhone 13,Phone,Operations,,Available,,MSP Stockroom,Damaged,926.0
+PHN0004,iPhone 15,Phone,Marketing,John Young,Assigned,2025-03-18,MSP Stockroom,Fair,2169.7
+KEY0002,Apple Magic Keyboard,Keyboard,HR,Grace Garcia,Assigned,2025-07-29,Austin Office,Good,579.49
+LAP0003,Dell Latitude 5440,Laptop,Engineering,,Available,,MSP Stockroom,Fair,484.98
+MON0003,"Dell UltraSharp 27""",Monitor,IT,,Available,,MSP Stockroom,Fair,619.55
+LAP0004,MacBook Pro 14,Laptop,Sales,Tom Park,Assigned,2022-06-18,MSP Stockroom,Good,1493.65
+MON0004,"LG 24"" Monitor",Monitor,Engineering,Nia Hassan,Assigned,2023-06-20,MSP Stockroom,Good,1348.4
+KEY0003,Logitech MX Keys,Keyboard,Engineering,Dana Doe,Assigned,2022-04-02,Austin Office,New,374.78
+PHN0005,iPhone 15,Phone,HR,Lena Brooks,Assigned,2023-07-10,Remote - Employee Home,Good,1284.11
+HDS0002,Jabra Evolve2,Headset,Operations,,Available,,MSP Stockroom,Good,1463.97
+LAP0005,Dell Latitude 7450,Laptop,Sales,Tom Adeyemi,Assigned,2025-01-04,Austin Office,Damaged,1712.02
+MON0005,"Dell UltraSharp 27""",Monitor,Finance,,Available,,MSP Stockroom,Good,557.77
+MON0006,"Dell UltraSharp 27""",Monitor,IT,Tom Smith,Assigned,2023-02-17,Austin Office,Good,189.93
+HDS0003,Logitech Zone 900,Headset,Engineering,Jane Doe,Assigned,2022-05-21,Austin Office,Good,291.89
+DCK0003,Dell WD19,Docking Station,HR,Priya Torres,Assigned,2023-07-13,Austin Office,Fair,1017.43
+LAP0006,MacBook Air M2,Laptop,HR,,Available,,MSP Stockroom,Good,1048.11
+MON0007,"Dell UltraSharp 27""",Monitor,Sales,John Park,Assigned,2023-05-20,Remote - Employee Home,Good,601.45
+LAP0007,Dell Latitude 5440,Laptop,Sales,Jane Hassan,Assigned,2025-02-25,Remote - Employee Home,Good,1145.1
+MON0008,"LG 24"" Monitor",Monitor,HR,Sam Doe,Assigned,2025-12-11,Remote - Employee Home,Good,876.31
+MON0009,"Dell UltraSharp 27""",Monitor,Marketing,,Available,,MSP Stockroom,New,1642.84
+KEY0004,Apple Magic Keyboard,Keyboard,Engineering,Dana Nair,Assigned,2024-02-14,Austin Office,Good,1098.39
+KEY0005,Apple Magic Keyboard,Keyboard,IT,Jane Smith,Assigned,2022-10-31,Austin Office,Damaged,1863.86
+HDS0004,Jabra Evolve2,Headset,HR,Sam Foster,Assigned,2024-03-28,Remote - Employee Home,Fair,487.51
+LAP0008,Dell Latitude 7450,Laptop,IT,Alex Lee,Assigned,2022-08-01,Remote - Employee Home,Damaged,2190.62
+PHN0006,iPhone 15,Phone,Finance,John Park,Assigned,2022-05-13,MSP Stockroom,Good,1683.35
+LAP0009,Dell Latitude 7450,Laptop,IT,Priya Smith,Assigned,2023-08-22,Austin Office,New,530.94
+PHN0007,iPhone 13,Phone,Operations,Lena Park,Assigned,2026-04-07,MSP Stockroom,Good,1009.41
+PHN0008,iPhone 15,Phone,Engineering,,In Repair,,MSP Stockroom,Fair,639.31
+MON0010,"LG 24"" Monitor",Monitor,IT,John Brooks,Assigned,2023-01-02,MSP Stockroom,Damaged,2192.0
+LAP0010,MacBook Air M2,Laptop,Engineering,Tom Doe,Assigned,2025-02-12,Remote - Employee Home,Good,473.38
+KEY0006,Logitech MX Keys,Keyboard,IT,,Available,,MSP Stockroom,Good,1519.12
+PHN0009,iPhone 13,Phone,Engineering,,In Repair,,MSP Stockroom,New,369.42
+PHN0010,iPhone 15,Phone,Engineering,Maria Klein,Assigned,2022-08-20,Austin Office,Good,691.17
+MON0011,"Dell UltraSharp 27""",Monitor,HR,John Smith,Assigned,2024-08-13,Remote - Employee Home,Fair,1456.08
+LAP0011,Dell Latitude 7450,Laptop,HR,John Doe,Assigned,2026-01-24,Austin Office,Damaged,1566.59
+LAP0012,Dell Latitude 5440,Laptop,Operations,,Available,,MSP Stockroom,New,411.26
+LAP0013,Dell Latitude 5440,Laptop,Engineering,,In Repair,,MSP Stockroom,Good,360.73
+DCK0004,CalDigit TS4,Docking Station,Marketing,,Missing,,MSP Stockroom,Damaged,635.31
+LAP0014,MacBook Air M2,Laptop,Sales,,In Repair,,MSP Stockroom,Fair,830.98
+HDS0005,Jabra Evolve2,Headset,IT,Jane Lee,Assigned,2026-04-09,Austin Office,Fair,605.99
+KEY0007,Logitech MX Keys,Keyboard,IT,Sam Smith,Assigned,2022-10-15,MSP Stockroom,Good,822.94
+KEY0008,Logitech MX Keys,Keyboard,Operations,Kevin Foster,Assigned,2023-06-25,Remote - Employee Home,Good,206.58
+KEY0009,Logitech MX Keys,Keyboard,Finance,Jane Park,Assigned,2024-01-20,MSP Stockroom,Good,1762.18
+MON0012,"Dell UltraSharp 27""",Monitor,Operations,Alex Smith,Assigned,2022-07-07,MSP Stockroom,Good,1215.84
+KEY0010,Apple Magic Keyboard,Keyboard,Sales,Tom Garcia,Assigned,2022-12-29,Austin Office,Good,1888.43
+DCK0005,CalDigit TS4,Docking Station,Marketing,Maria Lee,Assigned,2022-07-31,Remote - Employee Home,Good,410.94
+MON0013,"LG 24"" Monitor",Monitor,Engineering,,Available,,MSP Stockroom,Good,982.45
+KEY0011,Logitech MX Keys,Keyboard,HR,Lena Young,Assigned,2024-09-06,Austin Office,Good,1056.43
+LAP0015,Dell Latitude 7450,Laptop,IT,,Available,,MSP Stockroom,Good,323.83
+MON0014,"LG 24"" Monitor",Monitor,IT,Kevin Torres,Assigned,2025-03-24,MSP Stockroom,Fair,452.08
+LAP0016,Dell Latitude 7450,Laptop,IT,,Available,,MSP Stockroom,Good,1966.58
+PHN0011,iPhone 15,Phone,Engineering,Kevin Adeyemi,Assigned,2026-06-16,MSP Stockroom,Fair,1913.9
+KEY0012,Logitech MX Keys,Keyboard,IT,Omar Brooks,Assigned,2026-03-17,Austin Office,Good,2030.81
+LAP0017,MacBook Air M2,Laptop,Marketing,,Available,,MSP Stockroom,Damaged,1370.68
+HDS0006,Logitech Zone 900,Headset,Marketing,,Available,,MSP Stockroom,Good,2009.05
+MON0015,"Dell UltraSharp 27""",Monitor,HR,,Available,,MSP Stockroom,Good,656.84
+PHN0012,iPhone 15,Phone,Finance,,Available,,MSP Stockroom,New,735.74
+LAP0018,MacBook Pro 14,Laptop,Sales,,In Repair,,MSP Stockroom,Good,935.22
+LAP0019,MacBook Air M2,Laptop,HR,Omar Brooks,Assigned,2024-02-27,Remote - Employee Home,New,1857.43
+MON0016,"Dell UltraSharp 27""",Monitor,IT,,Available,,MSP Stockroom,Good,162.09
+MON0017,"LG 24"" Monitor",Monitor,IT,,Available,,MSP Stockroom,Good,1656.0
+DCK0006,Dell WD19,Docking Station,Finance,Dana Smith,Assigned,2024-04-22,Remote - Employee Home,Good,1542.24
+MON0018,"Dell UltraSharp 27""",Monitor,Engineering,,Available,,MSP Stockroom,Good,2009.2
+PHN0013,iPhone 13,Phone,HR,Grace Brooks,Assigned,2025-06-20,MSP Stockroom,New,927.16
+LAP0020,MacBook Pro 14,Laptop,HR,Marcus Foster,Assigned,2024-02-15,Remote - Employee Home,Good,317.91
+LAP0021,Dell Latitude 5440,Laptop,Finance,,Missing,,MSP Stockroom,Good,1751.53
+PHN0014,iPhone 13,Phone,Engineering,,In Repair,,MSP Stockroom,Good,639.02
+MON0019,"Dell UltraSharp 27""",Monitor,Engineering,Nia Torres,Assigned,2022-03-10,Remote - Employee Home,Good,1392.08
+HDS0007,Jabra Evolve2,Headset,Engineering,,Available,,MSP Stockroom,New,202.64
+LAP0022,Dell Latitude 7450,Laptop,Marketing,Jane Park,Assigned,2022-08-13,MSP Stockroom,Fair,647.84
+PHN0015,iPhone 15,Phone,Operations,,Available,,MSP Stockroom,New,2166.88
+DCK0007,CalDigit TS4,Docking Station,Marketing,Jane Hassan,Assigned,2022-11-09,Remote - Employee Home,Good,1891.63
+KEY0013,Apple Magic Keyboard,Keyboard,Finance,Tom Foster,Assigned,2023-11-29,Austin Office,Fair,1042.75
+DCK0008,CalDigit TS4,Docking Station,Operations,,Available,,MSP Stockroom,Good,1042.93
+DCK0009,CalDigit TS4,Docking Station,Engineering,Alex Brooks,Assigned,2025-02-13,MSP Stockroom,Fair,1318.19
+PHN0016,iPhone 15,Phone,IT,Priya Brooks,Assigned,2025-04-19,Remote - Employee Home,Good,679.62
+LAP0023,MacBook Pro 14,Laptop,Operations,Jane Klein,Assigned,2022-06-14,MSP Stockroom,Good,1288.11
+LAP0024,Dell Latitude 7450,Laptop,HR,,Available,,MSP Stockroom,Fair,340.76
+LAP0025,MacBook Air M2,Laptop,Operations,Dana Hassan,Assigned,2023-07-06,Remote - Employee Home,Good,2193.09
+PHN0017,iPhone 15,Phone,Finance,,Available,,MSP Stockroom,Good,397.34
+LAP0026,Dell Latitude 5440,Laptop,IT,,Available,,MSP Stockroom,Good,593.59
+MON0020,"LG 24"" Monitor",Monitor,IT,,Missing,,MSP Stockroom,Good,889.81
+LAP0027,MacBook Air M2,Laptop,Sales,Alex Adeyemi,Assigned,2025-10-12,Austin Office,Good,1693.22
+LAP0028,Dell Latitude 5440,Laptop,HR,Dana Garcia,Assigned,2025-06-15,Remote - Employee Home,Damaged,667.58
+KEY0014,Apple Magic Keyboard,Keyboard,HR,,Available,,MSP Stockroom,New,1440.36
+LAP0029,MacBook Air M2,Laptop,Finance,,Available,,MSP Stockroom,Damaged,392.83
+DCK0010,Dell WD19,Docking Station,HR,,Available,,MSP Stockroom,Fair,759.57
+PHN0018,iPhone 15,Phone,Operations,Lena Adeyemi,Assigned,2025-12-06,MSP Stockroom,Damaged,575.97
+LAP0030,Dell Latitude 5440,Laptop,Engineering,Jane Nair,Assigned,2026-06-22,Austin Office,Good,1563.21
+MON0021,"Dell UltraSharp 27""",Monitor,Marketing,Nia Foster,Assigned,2023-12-11,Remote - Employee Home,New,628.52
+LAP0031,MacBook Air M2,Laptop,Operations,Kevin Nair,Assigned,2024-12-30,MSP Stockroom,Fair,296.39
+LAP0032,MacBook Pro 14,Laptop,IT,Tom Torres,Assigned,2024-01-10,Austin Office,New,1561.79
+PHN0019,iPhone 15,Phone,HR,Jane Park,Assigned,2026-04-07,Remote - Employee Home,Fair,1655.79
+PHN0020,iPhone 13,Phone,Marketing,Lena Smith,Assigned,2022-03-14,Austin Office,Good,702.5
+LAP0033,MacBook Air M2,Laptop,Marketing,Tom Torres,Assigned,2025-06-21,Remote - Employee Home,Damaged,1043.56
+KEY0015,Apple Magic Keyboard,Keyboard,HR,Maria Young,Assigned,2025-11-25,Remote - Employee Home,Fair,826.1
+PHN0021,iPhone 15,Phone,HR,,Available,,MSP Stockroom,Fair,225.23
+LAP0034,MacBook Pro 14,Laptop,IT,Grace Hassan,Assigned,2021-11-11,Remote - Employee Home,Damaged,1498.2
+MON0022,"LG 24"" Monitor",Monitor,Operations,Lena Chen,Assigned,2023-09-11,Remote - Employee Home,Good,1707.98
+LAP0035,MacBook Air M2,Laptop,HR,,In Repair,,MSP Stockroom,Good,209.18
+PHN0022,iPhone 13,Phone,Finance,,Available,,MSP Stockroom,New,986.38
+LAP0036,Dell Latitude 5440,Laptop,Sales,Grace Nair,Assigned,2023-09-11,Austin Office,Damaged,748.32
+DCK0011,CalDigit TS4,Docking Station,HR,,Available,,MSP Stockroom,Good,446.52
+LAP0037,MacBook Air M2,Laptop,Finance,,Available,,MSP Stockroom,Fair,1000.63
+HDS0008,Logitech Zone 900,Headset,Finance,,Available,,MSP Stockroom,Good,1353.22
+HDS0009,Logitech Zone 900,Headset,HR,,Available,,MSP Stockroom,Good,831.5
+DCK0012,CalDigit TS4,Docking Station,Finance,Nia Klein,Assigned,2023-04-13,MSP Stockroom,Good,1904.83
+MON0023,"LG 24"" Monitor",Monitor,Marketing,,Available,,MSP Stockroom,Good,2176.25
+DCK0013,Dell WD19,Docking Station,Sales,Omar Park,Assigned,2024-08-17,MSP Stockroom,Fair,1942.09
+MON0024,"LG 24"" Monitor",Monitor,Engineering,Grace Young,Assigned,2025-08-15,Remote - Employee Home,New,1752.13
+LAP0038,Dell Latitude 7450,Laptop,IT,,Available,,MSP Stockroom,Fair,1911.65
+MON0025,"LG 24"" Monitor",Monitor,IT,,Available,,MSP Stockroom,Fair,223.59
+LAP0039,MacBook Pro 14,Laptop,Marketing,,Missing,,MSP Stockroom,Good,351.81
+PHN0023,iPhone 13,Phone,Marketing,Tom Smith,Assigned,2026-03-25,Remote - Employee Home,Good,265.04
+MON0026,"LG 24"" Monitor",Monitor,Operations,Lena Young,Assigned,2022-01-16,Remote - Employee Home,Good,508.89
+PHN0024,iPhone 15,Phone,Engineering,,Available,,MSP Stockroom,Fair,443.39
+MON0027,"LG 24"" Monitor",Monitor,Marketing,Tom Chen,Assigned,2023-11-18,MSP Stockroom,Fair,1539.1
+LAP0040,Dell Latitude 7450,Laptop,Operations,,In Repair,,MSP Stockroom,Good,1019.83
+LAP0041,MacBook Pro 14,Laptop,HR,Jane Klein,Assigned,2024-05-07,Remote - Employee Home,Good,1328.36
+HDS0010,Logitech Zone 900,Headset,IT,Chris Torres,Assigned,2026-06-11,Austin Office,Good,1555.89
+DCK0014,Dell WD19,Docking Station,Marketing,,In Repair,,MSP Stockroom,Fair,2001.02
+DCK0015,Dell WD19,Docking Station,Finance,,Available,,MSP Stockroom,Good,1422.83
+PHN0025,iPhone 13,Phone,Marketing,,Available,,MSP Stockroom,New,1766.65
+LAP0042,MacBook Pro 14,Laptop,Sales,,Available,,MSP Stockroom,Good,1001.78
+LAP0043,MacBook Pro 14,Laptop,Finance,Alex Foster,Assigned,2023-10-15,MSP Stockroom,Damaged,755.04
+KEY0016,Apple Magic Keyboard,Keyboard,Sales,Marcus Klein,Assigned,2022-09-11,MSP Stockroom,Fair,2158.88
+HDS0011,Logitech Zone 900,Headset,HR,Alex Hassan,Assigned,2025-10-17,MSP Stockroom,Good,1529.3
+PHN0026,iPhone 15,Phone,Finance,,Available,,MSP Stockroom,Good,1116.53
+PHN0027,iPhone 15,Phone,Engineering,,In Repair,,MSP Stockroom,New,1838.9
+HDS0012,Logitech Zone 900,Headset,Sales,,Available,,MSP Stockroom,New,226.28
+HDS0013,Jabra Evolve2,Headset,Operations,Chris Brooks,Assigned,2024-05-29,MSP Stockroom,Good,1673.44
+HDS0014,Logitech Zone 900,Headset,Marketing,Tom Lee,Assigned,2022-10-25,MSP Stockroom,New,1153.16
+MON0028,"LG 24"" Monitor",Monitor,Finance,Dana Brooks,Assigned,2025-03-01,MSP Stockroom,Fair,353.68
+PHN0028,iPhone 15,Phone,Finance,Jane Foster,Assigned,2021-11-13,MSP Stockroom,Good,1508.68
+PHN0029,iPhone 13,Phone,Finance,Priya Chen,Assigned,2023-04-28,MSP Stockroom,Good,1851.13
+PHN0030,iPhone 13,Phone,Engineering,,Available,,MSP Stockroom,Fair,1766.72
+PHN0031,iPhone 15,Phone,Engineering,,Available,,MSP Stockroom,Good,1786.95
+LAP0044,Dell Latitude 5440,Laptop,Finance,Lena Garcia,Assigned,2026-05-26,MSP Stockroom,Good,257.42
+DCK0016,Dell WD19,Docking Station,HR,,Available,,MSP Stockroom,Fair,1202.14
+LAP0045,MacBook Air M2,Laptop,Sales,,In Repair,,MSP Stockroom,Fair,1927.31
+MON0029,"LG 24"" Monitor",Monitor,Sales,,Available,,MSP Stockroom,Damaged,1886.96
+MON0030,"Dell UltraSharp 27""",Monitor,HR,Tom Doe,Assigned,2024-09-06,MSP Stockroom,Good,284.65
+LAP0046,MacBook Pro 14,Laptop,Operations,Alex Brooks,Assigned,2023-08-27,Austin Office,Good,353.32
+DCK0017,Dell WD19,Docking Station,Engineering,Maria Foster,Assigned,2023-12-12,Remote - Employee Home,Good,1645.71
+LAP0047,MacBook Pro 14,Laptop,Finance,,Available,,MSP Stockroom,Good,1122.25
+LAP0048,Dell Latitude 5440,Laptop,Sales,Nia Garcia,Assigned,2021-12-08,Austin Office,New,272.96
